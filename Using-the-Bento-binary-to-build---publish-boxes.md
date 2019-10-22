@@ -8,7 +8,7 @@ Bundle install:
 $ bundle install
 ```
 
-To build multiple templates for all providers (VirtualBox, Fusion, Parallels, etc):
+To build multiple templates for all providers (VirtualBox, VMware, Parallels, etc):
 
 ```
 $ bundle exec bento build ubuntu-16.04-amd64 ubuntu-16.04-i386
